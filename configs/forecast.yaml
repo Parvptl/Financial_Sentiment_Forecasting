@@ -1,0 +1,34 @@
+# Chronological splits (no shuffle) — adjust to your coverage
+splits:
+  train_end: "2023-12-31"   # inclusive last date in train
+  val_end: "2024-12-31"     # inclusive last date in val; test is after
+
+paths:
+  raw_scraped_csv: "sentfin_2020_2025.csv"
+  entity_list_csv: "entity_list_comprehensive.csv"
+  # Saved by model.py Cell 2 (fine-tuned). Cell 1-only file was sentiment_best.pt / cell1_checkpoint.
+  tokenizer_dir: "models/sentiment_tokenizer"
+  processed_parquet: "processed/forecast_panel.parquet"
+  sentiment_checkpoint: "models/sentiment_finetuned.pt"
+  deberta_model_id: "microsoft/deberta-v3-base"
+  outputs_dir: "outputs"
+  plots_dir: "plots"
+  logs_dir: "logs"
+
+yfinance:
+  start_buffer_days: 400  # history before min date for rolling market features
+  end_buffer_days: 30
+  session: "NS"  # primary suffix .NS; fallback .BO
+  auto_adjust: true
+  threads: true
+
+labels:
+  horizons_trading_days: [1, 2, 5]
+  direction_threshold_bp: 0  # UP if return > this many basis points (0 = sign only)
+
+features:
+  rolling_windows_calendar_days: [3, 5]
+  market_lookback_trading_days: 20
+  embedding_dim_cap: 64  # PCA or truncate for classical models (full dim used for MLP branch)
+
+random_seed: 42

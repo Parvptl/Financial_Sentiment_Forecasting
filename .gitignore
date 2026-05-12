@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+*.pth
+*.bin
+
+# Large datasets
+*.parquet
+*.csv
+
+# Outputs
+outputs/
+plots/
+
+# Logs
+logs/
+*.log
+forecast.out
+forecast.err
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

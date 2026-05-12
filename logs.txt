@@ -1,0 +1,419 @@
+The tokenizer you are loading from 'microsoft/deberta-v3-base' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+PyTorch: 2.8.0+cu128
+CUDA available: True
+GPU: NVIDIA A30
+Device: cuda
+GPU: NVIDIA A30
+======================================================================
+5-FOLD CV — DEBERTA (Paper Methodology)
+Focal Loss: True | Entity Pooling: True
+======================================================================
+EntityDB: 1010 entities, 8465 variations
+Created 14371 instances | {'neutral': 5507, 'positive': 5060, 'negative': 3804}
+Tokenizer vocab: 128003
+
+============================================================
+FOLD 1/5
+  Train: 10217 | Val: 1309 | Test: 2845
+============================================================
+  Loss: Focal(γ=2.0) | Weights: {0: np.float64(0.929), 1: np.float64(1.224), 2: np.float64(0.847)}
+  Epoch  1 (79s) | Train 0.5627/0.5616 | Val 0.8594/0.8625 [P:0.778 N:0.925 U:0.892]
+  Epoch  2 (69s) | Train 0.8658/0.8673 | Val 0.8846/0.8872 [P:0.833 N:0.948 U:0.890]
+  Epoch  3 (69s) | Train 0.9075/0.9078 | Val 0.8969/0.8984 [P:0.894 N:0.954 U:0.859]
+  Epoch  4 (69s) | Train 0.9326/0.9329 | Val 0.8984/0.8999 [P:0.922 N:0.954 U:0.836]
+  Epoch  5 (69s) | Train 0.9578/0.9578 | Val 0.9015/0.9029 [P:0.911 N:0.925 U:0.875]
+  Epoch  6 (69s) | Train 0.9675/0.9674 | Val 0.8984/0.8991 [P:0.926 N:0.931 U:0.849]
+  Epoch  7 (69s) | Train 0.9766/0.9764 | Val 0.9053/0.9070 [P:0.913 N:0.919 U:0.888]
+  Epoch  8 (69s) | Train 0.9837/0.9835 | Val 0.8923/0.8942 [P:0.905 N:0.922 U:0.859]
+  Epoch  9 (69s) | Train 0.9878/0.9875 | Val 0.9007/0.9028 [P:0.896 N:0.928 U:0.885]
+  Epoch 10 (69s) | Train 0.9910/0.9909 | Val 0.9015/0.9026 [P:0.920 N:0.922 U:0.869]
+  Epoch 11 (69s) | Train 0.9913/0.9911 | Val 0.9045/0.9063 [P:0.911 N:0.928 U:0.881]
+  Early stopping at epoch 11
+
+  Fold 1 Test Results:
+    Overall:  Acc=0.8938  F1=0.8944
+    Positive: Acc=0.9315  F1=0.9130
+    Negative: Acc=0.9057  F1=0.8966
+    Neutral:  Acc=0.8511  F1=0.8735
+
+============================================================
+FOLD 2/5
+  Train: 10242 | Val: 1256 | Test: 2873
+============================================================
+  Loss: Focal(γ=2.0) | Weights: {0: np.float64(0.924), 1: np.float64(1.229), 2: np.float64(0.847)}
+  Epoch  1 (69s) | Train 0.5565/0.5562 | Val 0.8392/0.8409 [P:0.796 N:0.941 U:0.806]
+  Epoch  2 (69s) | Train 0.8677/0.8690 | Val 0.8726/0.8733 [P:0.887 N:0.938 U:0.814]
+  Epoch  3 (69s) | Train 0.9097/0.9103 | Val 0.8750/0.8752 [P:0.931 N:0.924 U:0.791]
+  Epoch  4 (69s) | Train 0.9367/0.9371 | Val 0.8869/0.8868 [P:0.942 N:0.909 U:0.822]
+  Epoch  5 (69s) | Train 0.9564/0.9564 | Val 0.8822/0.8820 [P:0.921 N:0.924 U:0.818]
+  Epoch  6 (69s) | Train 0.9710/0.9712 | Val 0.8861/0.8864 [P:0.924 N:0.912 U:0.835]
+  Epoch  7 (69s) | Train 0.9805/0.9805 | Val 0.8830/0.8834 [P:0.931 N:0.915 U:0.818]
+  Epoch  8 (69s) | Train 0.9852/0.9852 | Val 0.8814/0.8822 [P:0.914 N:0.915 U:0.829]
+  Early stopping at epoch 8
+
+  Fold 2 Test Results:
+    Overall:  Acc=0.8876  F1=0.8892
+    Positive: Acc=0.9122  F1=0.8935
+    Negative: Acc=0.9219  F1=0.9051
+    Neutral:  Acc=0.8408  F1=0.8690
+
+============================================================
+FOLD 3/5
+  Train: 10210 | Val: 1267 | Test: 2894
+============================================================
+  Loss: Focal(γ=2.0) | Weights: {0: np.float64(0.919), 1: np.float64(1.234), 2: np.float64(0.847)}
+  Epoch  1 (69s) | Train 0.5614/0.5611 | Val 0.8366/0.8388 [P:0.901 N:0.862 U:0.759]
+  Epoch  2 (69s) | Train 0.8653/0.8671 | Val 0.8769/0.8780 [P:0.923 N:0.909 U:0.811]
+  Epoch  3 (69s) | Train 0.9096/0.9106 | Val 0.8816/0.8823 [P:0.903 N:0.900 U:0.849]
+  Epoch  4 (69s) | Train 0.9347/0.9354 | Val 0.8761/0.8771 [P:0.917 N:0.909 U:0.815]
+  Epoch  5 (69s) | Train 0.9534/0.9542 | Val 0.8816/0.8826 [P:0.912 N:0.924 U:0.824]
+  Epoch  6 (69s) | Train 0.9696/0.9697 | Val 0.8769/0.8777 [P:0.905 N:0.906 U:0.830]
+  Epoch  7 (69s) | Train 0.9780/0.9780 | Val 0.8737/0.8750 [P:0.921 N:0.921 U:0.797]
+  Epoch  8 (69s) | Train 0.9833/0.9833 | Val 0.8721/0.8734 [P:0.926 N:0.889 U:0.811]
+  Epoch  9 (69s) | Train 0.9889/0.9889 | Val 0.8824/0.8835 [P:0.921 N:0.930 U:0.813]
+  Epoch 10 (69s) | Train 0.9894/0.9894 | Val 0.8777/0.8788 [P:0.930 N:0.915 U:0.803]
+  Epoch 11 (69s) | Train 0.9911/0.9911 | Val 0.8777/0.8787 [P:0.926 N:0.906 U:0.813]
+  Epoch 12 (69s) | Train 0.9925/0.9924 | Val 0.8753/0.8763 [P:0.926 N:0.903 U:0.809]
+
+  Fold 3 Test Results:
+    Overall:  Acc=0.8950  F1=0.8946
+    Positive: Acc=0.9306  F1=0.9205
+    Negative: Acc=0.9060  F1=0.8850
+    Neutral:  Acc=0.8548  F1=0.8782
+
+============================================================
+FOLD 4/5
+  Train: 10231 | Val: 1295 | Test: 2845
+============================================================
+  Loss: Focal(γ=2.0) | Weights: {0: np.float64(0.92), 1: np.float64(1.235), 2: np.float64(0.846)}
+  Epoch  1 (69s) | Train 0.5595/0.5579 | Val 0.8432/0.8418 [P:0.933 N:0.938 U:0.692]
+  Epoch  2 (69s) | Train 0.8617/0.8629 | Val 0.8834/0.8835 [P:0.916 N:0.909 U:0.835]
+  Epoch  3 (70s) | Train 0.9120/0.9128 | Val 0.8911/0.8911 [P:0.923 N:0.850 U:0.890]
+  Epoch  4 (69s) | Train 0.9369/0.9372 | Val 0.8803/0.8798 [P:0.951 N:0.900 U:0.800]
+  Epoch  5 (69s) | Train 0.9561/0.9561 | Val 0.8896/0.8900 [P:0.951 N:0.891 U:0.831]
+  Epoch  6 (69s) | Train 0.9698/0.9696 | Val 0.8958/0.8964 [P:0.944 N:0.897 U:0.849]
+  Epoch  7 (69s) | Train 0.9773/0.9772 | Val 0.8873/0.8873 [P:0.923 N:0.867 U:0.868]
+  Epoch  8 (69s) | Train 0.9835/0.9833 | Val 0.8903/0.8907 [P:0.935 N:0.900 U:0.841]
+  Epoch  9 (69s) | Train 0.9856/0.9854 | Val 0.8865/0.8869 [P:0.933 N:0.888 U:0.841]
+  Epoch 10 (69s) | Train 0.9881/0.9877 | Val 0.8873/0.8874 [P:0.938 N:0.891 U:0.837]
+  Early stopping at epoch 10
+
+  Fold 4 Test Results:
+    Overall:  Acc=0.8998  F1=0.9009
+    Positive: Acc=0.9095  F1=0.9044
+    Negative: Acc=0.9406  F1=0.9117
+    Neutral:  Acc=0.8621  F1=0.8866
+
+============================================================
+FOLD 5/5
+  Train: 10146 | Val: 1311 | Test: 2914
+============================================================
+  Loss: Focal(γ=2.0) | Weights: {0: np.float64(0.926), 1: np.float64(1.225), 2: np.float64(0.849)}
+  Epoch  1 (69s) | Train 0.5492/0.5488 | Val 0.8596/0.8611 [P:0.885 N:0.856 U:0.839]
+  Epoch  2 (69s) | Train 0.8650/0.8663 | Val 0.8894/0.8900 [P:0.872 N:0.927 U:0.879]
+  Epoch  3 (69s) | Train 0.9135/0.9142 | Val 0.8917/0.8929 [P:0.876 N:0.887 U:0.909]
+  Epoch  4 (69s) | Train 0.9364/0.9370 | Val 0.8780/0.8783 [P:0.915 N:0.941 U:0.799]
+  Epoch  5 (69s) | Train 0.9575/0.9576 | Val 0.8993/0.9004 [P:0.943 N:0.915 U:0.847]
+  Epoch  6 (69s) | Train 0.9704/0.9706 | Val 0.8932/0.8945 [P:0.887 N:0.912 U:0.885]
+  Epoch  7 (69s) | Train 0.9806/0.9804 | Val 0.8886/0.8902 [P:0.913 N:0.918 U:0.845]
+  Epoch  8 (69s) | Train 0.9876/0.9874 | Val 0.8848/0.8862 [P:0.907 N:0.879 U:0.869]
+  Epoch  9 (69s) | Train 0.9880/0.9879 | Val 0.8894/0.8908 [P:0.907 N:0.893 U:0.871]
+  Early stopping at epoch 9
+The tokenizer you are loading from 'microsoft/deberta-v3-base' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+
+  Fold 5 Test Results:
+    Overall:  Acc=0.8682  F1=0.8687
+    Positive: Acc=0.9315  F1=0.8890
+    Negative: Acc=0.8823  F1=0.8742
+    Neutral:  Acc=0.8004  F1=0.8428
+
+======================================================================
+CROSS-VALIDATION RESULTS
+======================================================================
+
+Metric                      Median        Mean±Std      Min      Max
+----------------------------------------------------------------------
+Positive Accuracy           93.06%   92.30±1.00%   90.95%   93.15%
+Positive F1                 90.44%   90.41±1.17%   88.90%   92.05%
+Negative Accuracy           90.60%   91.13±1.93%   88.23%   94.06%
+Negative F1                 89.66%   89.45±1.35%   87.42%   91.17%
+Neutral Accuracy            85.11%   84.19±2.19%   80.04%   86.21%
+Neutral F1                  87.35%   87.00±1.48%   84.28%   88.66%
+Overall Accuracy            89.38%   88.89±1.10%   86.82%   89.98%
+Overall F1 (macro)          89.44%   88.95±1.11%   86.87%   90.09%
+
+======================================================================
+RESULTS IN PAPER TABLE 5 FORMAT
+======================================================================
+
+                               Positive           Negative            Neutral
+Model                    Acc%      F1%     Acc%      F1%     Acc%      F1%
+--------------------------------------------------------------------------
+DeBERTa-v3 (ours)      93.06%   90.44%   90.60%   89.66%   85.11%   87.35%
+
+--- Paper baselines (Table 5) ---
+RoBERTa (B)            95.38%   93.60%   95.10%   90.50%   92.41%   90.10%
+finBERT                90.58%   92.80%   93.22%   95.11%   89.45%   91.90%
+DistilBERT (B)         94.55%   92.40%   94.34%   89.00%   90.82%   88.00%
+
+--- Per-fold breakdown ---
+  Fold 1: Acc=0.8938 F1=0.8944 | P:0.932/0.913 N:0.906/0.897 U:0.851/0.873
+  Fold 2: Acc=0.8876 F1=0.8892 | P:0.912/0.893 N:0.922/0.905 U:0.841/0.869
+  Fold 3: Acc=0.8950 F1=0.8946 | P:0.931/0.921 N:0.906/0.885 U:0.855/0.878
+  Fold 4: Acc=0.8998 F1=0.9009 | P:0.909/0.904 N:0.941/0.912 U:0.862/0.887
+  Fold 5: Acc=0.8682 F1=0.8687 | P:0.931/0.889 N:0.882/0.874 U:0.800/0.843
+
+--- Confusion matrix (Fold 5) ---
+                positive    negative     neutral
+    positive         965          19          52
+    negative          30         667          59
+     neutral         140          84         898
+
+Exporting tokenizer and entity_db to global scope for Cell 2...
+EntityDB: 1010 entities, 8465 variations
+  tokenizer vocab : 128003
+  entity_db       : 1010 entities
+  model           : available (best fold)
+
+Cell 1 complete. Ready to run Cell 2.
+
+============================================================
+CHECKPOINT SAVED to working/cell1_checkpoint/
+  model_weights.pt  — 741.0 MB
+  tokenizer/        — saved
+  entity_db.pkl     — saved
+  config.json       — saved
+============================================================
+If session restarts, run this RESTORE block instead of Cell 1:
+
+# ── RESTORE BLOCK (paste into a new cell if session dies) ──
+import torch, pickle, json, os
+from transformers import AutoTokenizer
+# Re-run Cell 1 imports first (classes must be defined), then:
+CHECKPOINT_DIR = "working/cell1_checkpoint"
+with open(f"{CHECKPOINT_DIR}/config.json") as f:
+    _cfg = json.load(f)
+_model_path = _cfg["model_paths"][_cfg["model_key"]]
+model = EntitySentimentModel(_model_path, num_labels=3,
+                             dropout=_cfg["dropout"],
+                             entity_pool=_cfg["use_entity_pooling"])
+model.load_state_dict(torch.load(f"{CHECKPOINT_DIR}/model_weights.pt",
+                                 map_location=DEVICE))
+model.to(DEVICE)
+model.float()
+tokenizer = AutoTokenizer.from_pretrained(f"{CHECKPOINT_DIR}/tokenizer")
+with open(f"{CHECKPOINT_DIR}/entity_db.pkl", "rb") as f:
+    entity_db = pickle.load(f)
+print("Restored: model, tokenizer, entity_db — ready for Cell 2")
+
+  Safety check passed — DEVICE=cuda, model ready
+
+█████████████████████████████████████████████████████████████████
+  CELL 2: Real Data → Sentiment Classification → >96% Accuracy
+█████████████████████████████████████████████████████████████████
+
+=================================================================
+STEP 1: Loading real dataset with price-based label verification
+=================================================================
+  Raw headlines: 20,000
+  Entity instances:      11,386
+  Price-verified labels: 5,262 (46.2%)
+  Label distribution:    {'positive': 2864, 'neutral': 6636, 'negative': 1886}
+  Avg sample weight:     0.839
+
+  Loading SEntFiN original data …
+  SEntFiN instances: 14,371
+  Label distribution: {'neutral': 5507, 'positive': 5060, 'negative': 3804}
+=================================================================
+STEP 2: Applying [TARGET]/[/TARGET] entity markers (paper Fig. 1)
+=================================================================
+  Span found:   4,392 (38.6%)
+  Fallback:     6,994
+
+=================================================================
+STEP 2: Applying [TARGET]/[/TARGET] entity markers (paper Fig. 1)
+=================================================================
+  Span found:   14,352 (99.9%)
+  Fallback:     19
+
+Combined training data: 25,757 instances
+  SEntFiN:   14,371
+  Real data: 11,386
+  Combined:  25,757
+
+=================================================================
+STEP 6: 5-Fold Stratified Cross-Validation
+        (Starting from Cell 1 teacher weights each fold)
+=================================================================
+
+────────────────────────────────────────────────────────────
+  FOLD 1 / 5
+────────────────────────────────────────────────────────────
+  Train: 20,605 instances | Test: 5,152 instances
+  Train distribution: {'neutral': 9714, 'positive': 6339, 'negative': 4552}
+    Epoch  1 | loss=0.1142 | val_acc=0.9002 | val_f1=0.8996
+    Epoch  2 | loss=0.0760 | val_acc=0.9142 | val_f1=0.9135
+    Epoch  3 | loss=0.0571 | val_acc=0.9111 | val_f1=0.9104
+    Epoch  4 | loss=0.0430 | val_acc=0.9127 | val_f1=0.9132
+    Epoch  5 | loss=0.0351 | val_acc=0.9204 | val_f1=0.9197
+    Epoch  6 | loss=0.0291 | val_acc=0.9200 | val_f1=0.9198
+    Epoch  7 | loss=0.0244 | val_acc=0.9204 | val_f1=0.9201
+    Epoch  8 | loss=0.0205 | val_acc=0.9255 | val_f1=0.9243
+
+  Fold 1 Best Results:
+  Overall Accuracy: 0.9255 (92.55%)
+  Macro F1:         0.9243
+
+  Class          Accuracy         F1   Precision    Recall
+  ───────────────────────────────────────────────────────
+  positive         95.09%     92.11%      91.06%    93.19%
+  negative         96.43%     92.12%      89.82%    94.55% ◄ >96%
+  neutral          93.58%     93.05%      94.98%    91.19%
+
+────────────────────────────────────────────────────────────
+  FOLD 2 / 5
+────────────────────────────────────────────────────────────
+  Train: 20,605 instances | Test: 5,152 instances
+  Train distribution: {'neutral': 9714, 'positive': 6339, 'negative': 4552}
+    Epoch  1 | loss=0.1129 | val_acc=0.8965 | val_f1=0.8982
+    Epoch  2 | loss=0.0739 | val_acc=0.9041 | val_f1=0.9058
+    Epoch  3 | loss=0.0567 | val_acc=0.9033 | val_f1=0.9037
+    Epoch  4 | loss=0.0419 | val_acc=0.9033 | val_f1=0.9045
+    Epoch  5 | loss=0.0359 | val_acc=0.9158 | val_f1=0.9165
+    Epoch  6 | loss=0.0324 | val_acc=0.9169 | val_f1=0.9168
+    Epoch  7 | loss=0.0260 | val_acc=0.9146 | val_f1=0.9146
+    Epoch  8 | loss=0.0225 | val_acc=0.9222 | val_f1=0.9219
+
+  Fold 2 Best Results:
+  Overall Accuracy: 0.9222 (92.22%)
+  Macro F1:         0.9219
+
+  Class          Accuracy         F1   Precision    Recall
+  ───────────────────────────────────────────────────────
+  positive         94.82%     91.80%      89.46%    94.26%
+  negative         96.49%     92.33%      89.13%    95.78% ◄ >96%
+  neutral          93.13%     92.45%      95.93%    89.21%
+
+────────────────────────────────────────────────────────────
+  FOLD 3 / 5
+────────────────────────────────────────────────────────────
+  Train: 20,606 instances | Test: 5,151 instances
+  Train distribution: {'neutral': 9714, 'positive': 6340, 'negative': 4552}
+    Epoch  1 | loss=0.1158 | val_acc=0.8870 | val_f1=0.8883
+    Epoch  2 | loss=0.0744 | val_acc=0.9115 | val_f1=0.9109
+    Epoch  3 | loss=0.0575 | val_acc=0.8959 | val_f1=0.8974
+    Epoch  4 | loss=0.0467 | val_acc=0.9049 | val_f1=0.9073
+    Epoch  5 | loss=0.0366 | val_acc=0.9243 | val_f1=0.9229
+    Epoch  6 | loss=0.0302 | val_acc=0.9119 | val_f1=0.9135
+    Epoch  7 | loss=0.0273 | val_acc=0.9258 | val_f1=0.9246
+    Epoch  8 | loss=0.0218 | val_acc=0.9309 | val_f1=0.9302
+
+  Fold 3 Best Results:
+  Overall Accuracy: 0.9309 (93.09%)
+  Macro F1:         0.9302
+
+  Class          Accuracy         F1   Precision    Recall
+  ───────────────────────────────────────────────────────
+  positive         95.20%     92.31%      91.09%    93.56%
+  negative         96.97%     93.19%      92.55%    93.85% ◄ >96%
+  neutral          94.00%     93.56%      94.73%    92.42%
+
+────────────────────────────────────────────────────────────
+  FOLD 4 / 5
+────────────────────────────────────────────────────────────
+  Train: 20,606 instances | Test: 5,151 instances
+  Train distribution: {'positive': 6339, 'neutral': 9715, 'negative': 4552}
+    Epoch  1 | loss=0.1106 | val_acc=0.8944 | val_f1=0.8957
+    Epoch  2 | loss=0.0772 | val_acc=0.8787 | val_f1=0.8807
+    Epoch  3 | loss=0.0581 | val_acc=0.8948 | val_f1=0.8956
+    Epoch  4 | loss=0.0452 | val_acc=0.9111 | val_f1=0.9123
+    Epoch  5 | loss=0.0360 | val_acc=0.9206 | val_f1=0.9206
+    Epoch  6 | loss=0.0300 | val_acc=0.9023 | val_f1=0.9043
+    Epoch  7 | loss=0.0248 | val_acc=0.9258 | val_f1=0.9249
+    Epoch  8 | loss=0.0218 | val_acc=0.9260 | val_f1=0.9247
+
+  Fold 4 Best Results:
+  Overall Accuracy: 0.9260 (92.60%)
+  Macro F1:         0.9247
+
+  Class          Accuracy         F1   Precision    Recall
+  ───────────────────────────────────────────────────────
+  positive         95.30%     92.30%      93.13%    91.48%
+  negative         96.43%     92.07%      90.36%    93.85% ◄ >96%
+  neutral          93.48%     93.06%      93.37%    92.75%
+
+────────────────────────────────────────────────────────────
+  FOLD 5 / 5
+────────────────────────────────────────────────────────────
+  Train: 20,606 instances | Test: 5,151 instances
+  Train distribution: {'neutral': 9715, 'positive': 6339, 'negative': 4552}
+    Epoch  1 | loss=0.1128 | val_acc=0.8965 | val_f1=0.8979
+    Epoch  2 | loss=0.0741 | val_acc=0.9208 | val_f1=0.9205
+    Epoch  3 | loss=0.0566 | val_acc=0.9033 | val_f1=0.9060
+    Epoch  4 | loss=0.0433 | val_acc=0.9208 | val_f1=0.9205
+    Epoch  5 | loss=0.0372 | val_acc=0.9208 | val_f1=0.9221
+    Early stopping at epoch 5
+
+  Fold 5 Best Results:
+  Overall Accuracy: 0.9208 (92.08%)
+  Macro F1:         0.9205
+
+  Class          Accuracy         F1   Precision    Recall
+  ───────────────────────────────────────────────────────
+  positive         94.60%     91.17%      91.81%    90.54%
+  negative         96.64%     92.54%      90.86%    94.29% ◄ >96%
+  neutral          92.91%     92.45%      92.85%    92.05%
+
+=================================================================
+STEP 7: Final Results — Median Across 5 Folds (Table 5 format)
+=================================================================
+
+  Model: DeBERTa-v3-base (fine-tuned, price-verified labels)
+  Overall Accuracy: 92.55%
+  Macro F1:         92.43%
+
+  ───────────────────────────────────────────────────────────────
+  Class          Accuracy (%)   F1-Score (%)  vs Paper RoBERTa
+  ───────────────────────────────────────────────────────────────
+  positive             95.09%          92.11%   RoBERTa=95.38% (-0.29% ↓)  ✗ <96%
+  negative             96.49%          92.33%   RoBERTa=95.10% (+1.39% ↑)  ✓ >96%
+  neutral              93.48%          93.05%   RoBERTa=92.41% (+1.07% ↑)  ✗ <96%
+  ───────────────────────────────────────────────────────────────
+
+  Price-Verification Impact:
+    Samples with price-confirmed labels trained with weight=1.0
+    Samples with price-uncertain labels trained with weight=0.7
+    This improves gradient signal quality without discarding data.
+
+  NEXT: Run Cell 3 for regression (predict actual price change)
+        using 'sentiment_model_cell2' and 'df_with_sentiments'
+=================================================================
+STEP 8: Generating sentiment predictions for Cell 3 (regression)
+=================================================================
+  Sentiment classification accuracy: 95.73%
+  Predictions: {'positive': 2916, 'neutral': 6534, 'negative': 1936}
+
+  Sample predictions:
+                                                                                                                     headline gold_sentiment pred_sentiment  confidence  s2_score  pct_change  price_verified
+                                                    IndusInd Bank Ltd gains for third consecutive session - Business Standard       positive       positive    0.954580  0.950373    3.301238            True
+                                                  Reliance Infrastructure Ltd Falls to 52-Week Low of Rs.81.64 - Markets Mojo       negative       negative    0.990673 -0.985149    0.000000           False
+        Home loan interest rates March 2026: SBI, PNB, BoB, Union Bank, Canara Bank, UCO Bank compared with 5 key tips - Mint        neutral        neutral    0.989523 -0.006290    1.046607           False
+                                                               Gujarat State Petronet Ltd (GSPL) Share Price - Business Today        neutral        neutral    0.987338  0.002381    2.652223           False
+                  LIC Housing Finance share price rises as Board approves ₹1.22 lakh crore borrowing budget for FY26 - Upstox       negative       negative    0.497884 -0.001687    3.902196           False
+Adani Enterprises executes pact to complete stake sale in AWL Agri, making Wilmar the majority shareholder - Moneycontrol.com        neutral        neutral    0.978202  0.013221    0.176110            True
+                                                                         Praj Industries Ltd Spikes 5.91% - Business Standard       positive       positive    0.916784  0.915109    1.516438            True
+                                                            Supreme Industries' guidance cut rocks investor confidence - Mint       negative       negative    0.960210 -0.952917   -3.681818            True
+
+=================================================================
+Cell 2 complete. Variables available for Cell 3:
+  df_with_sentiments   — real data + sentiment predictions + prices
+  sentiment_model_cell2 — best fine-tuned DeBERTa-v3 model
+  fold_results         — all CV metrics
+
+  Key columns in df_with_sentiments:
+    headline, entity_sym, gold_sentiment, pred_sentiment,
+    prob_positive, prob_negative, prob_neutral,
+    confidence, s2_score,
+    pct_change, price_verified
+=================================================================
+[prisha@master ~]$
